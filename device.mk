@@ -173,7 +173,7 @@ $(call soong_config_set_bool,libion,legacy_impl,true)
 
 # Lights
 PRODUCT_PACKAGES += \
-    android.hardware.light-service.blossom
+    android.hardware.light-service.lineage
 
 # Sensors
 PRODUCT_PACKAGES += \
@@ -538,9 +538,6 @@ PRODUCT_SOONG_NAMESPACES += \
     hardware/mediatek/libmtkperf_client \
     $(LOCAL_PATH)/power-libperfmgr \
     $(LOCAL_PATH)
-
-# Overlay
-$(call inherit-product, hardware/mediatek/overlay/mssi.mk)
 
 
 # Runtime Resource Overlays
